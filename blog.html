@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | Manuel Rubio</title>
+  <meta name="description" content="Artículos sobre mejora continua, operaciones y mantenimiento industrial.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Inicio">MR<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="/blog.html">Blog</a><a href="/proyectos.html">Proyectos</a><a href="/index.html#sobre-mi">Sobre mí</a><a class="nav-cta" href="/contacto.html">Hablemos</a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">Blog</p>
+      <h1>Ideas prácticas para operaciones mejores.</h1>
+      <div class="filter-bar" aria-label="Filtrar artículos">
+        <button class="filter-button active" type="button" data-filter="todos">Todos</button>
+        <button class="filter-button" type="button" data-filter="mejora">Mejora continua</button>
+        <button class="filter-button" type="button" data-filter="mantenimiento">Mantenimiento</button>
+        <button class="filter-button" type="button" data-filter="operaciones">Operaciones</button>
+      </div>
+    </section>
+    <section class="blog-list">
+      <div class="blog-grid">
+        <article class="post-card" data-category="mejora">
+          <a href="/articulos/mejora-continua-resultados.html">
+            <div class="post-visual visual-one"><span>01</span></div>
+            <div class="post-content"><p class="post-meta">Mejora continua · 6 min</p><h3>Por qué la mejora continua falla sin disciplina operativa</h3><p>La diferencia entre una iniciativa inspiradora y una mejora sostenible está en el sistema cotidiano.</p><span class="card-link">Leer artículo →</span></div>
+          </a>
+        </article>
+        <article class="post-card" data-category="mantenimiento">
+          <a href="/articulos/mantenimiento-fiabilidad.html">
+            <div class="post-visual visual-two"><span>02</span></div>
+            <div class="post-content"><p class="post-meta">Mantenimiento · 5 min</p><h3>De apagar incendios a gestionar la confiabilidad</h3><p>Tres cambios que permiten pasar de la urgencia permanente a decisiones basadas en riesgo.</p><span class="card-link">Leer artículo →</span></div>
+          </a>
+        </article>
+        <article class="post-card" data-category="operaciones">
+          <a href="/articulos/indicadores-operativos.html">
+            <div class="post-visual visual-three"><span>03</span></div>
+            <div class="post-content"><p class="post-meta">Operaciones · 4 min</p><h3>Indicadores que sirven para decidir, no solo informar</h3><p>Cómo elegir métricas que guíen conversaciones útiles y acciones concretas.</p><span class="card-link">Leer artículo →</span></div>
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="/">MR<span>.</span></a>
+    <p>Ingeniería industrial aplicada a resultados sostenibles.</p>
+    <div class="footer-links"><a href="/blog.html">Blog</a><a href="/proyectos.html">Proyectos</a><a href="/contacto.html">Contacto</a></div>
+    <p class="copyright">© <span id="year"></span> Manuel Rubio</p>
+  </footer>
+  <script src="/script.js"></script>
+</body>
+</html>
